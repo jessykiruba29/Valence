@@ -1,0 +1,74 @@
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
+}
+.bg {
+  position: relative;
+  width: 100%;
+  min-height: 96vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden; /* just in case animation shifts go out of bounds */
+}
+
+/* Animated background layer */
+.bg::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background-image: url("https://assets.onecompiler.app/42sryw8q2/42sryuhsc/wall.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: 5%;
+  z-index: 0;
+  opacity: 1;
+  animation: float 4s ease-in-out infinite;
+}
+.signup{
+    position: relative;
+    display: flex;
+    margin-bottom: 15%;
+    box-sizing: border-box;
+    width:350px;
+    height:400px;
+    margin-left: 50%;
+    margin-right: 10%;;
+    flex-direction: column;
+    background-color: rgba(245, 217, 114, 0);
+    z-index: 2;
+    
+}
+.title{
+    color:rgb(81, 80, 80);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    font-size: 45px;
+}
+input{
+    height:40px;
+    margin-bottom: 8%;
+    border-radius: 30px;
+    border:1px solid rgba(0, 0, 0, 0.466);
+    padding: 10px 15px 10px;
+    font-size: 20px;
+    background-color: rgba(255, 231, 169, 0.192);
+    color:rgb(81, 80, 80)
+}
+.lnk{
+  text-decoration: none;
+  font-size: 17px;
+}
+.lnk:hover{
+  text-decoration: underline;
+}
+.err-msg{
+  color:red;
+  margin-top: 5%;;
+  text-align: center;
+
+}

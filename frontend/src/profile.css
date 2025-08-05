@@ -1,0 +1,99 @@
+/* Background wrapper with chemistry lab vibes */
+/* Chemistry-themed background and full center */
+.update-bg {
+  background: linear-gradient(135deg, #ffe0b2, #ffcc80);
+  min-height: 96vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Orbitron', sans-serif;
+  position: relative;
+  z-index: 10;
+}
+
+/* Profile card in perfect center */
+.profile-pag {
+  background: rgba(24, 24, 24, 0.85);
+  border: 2px solid #ffc367;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 0 40px #ffc3679d;
+  text-align: center;
+  width: 400px;
+  color: #ffc367;
+  position: relative;
+  z-index: 20;
+}
+
+
+
+/* Profile image container like a molecule */
+.profile-pic-containe {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  margin: 0 auto 20px auto;
+}
+
+/* Profile image */
+.profile-pi {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #ffc367;
+  box-shadow: 0 0 15px #ffc36799;
+}
+
+/* Camera upload button */
+.camera-ico {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: #ffc367;
+  color: #1f1f1f;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+ 
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 0 10px #ffc367;
+}
+
+.camera-ico:hover {
+  background-color: #ffb84d;
+  transform: scale(1.03);
+}
+
+/* Hide file input */
+.hidden-file-input {
+  display: none;
+}
+
+/* Name styled like an element label */
+.profile-pag h3 {
+  font-size: 26px;
+  font-weight: bold;
+  color: #ffda9e;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+/* Stylish button like lab controls */
+.upd {
+  padding: 12px 30px;
+  background-color: transparent;
+  border: 2px solid #ffc367;
+  border-radius: 30px;
+  color: #ffc367;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.profile-pag button:hover {
+  background-color: #ffc367;
+  color: #1f1f1f;
+}
