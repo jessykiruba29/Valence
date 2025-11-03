@@ -5,7 +5,7 @@ export const protect = async (req, res, next) => {
   const token = req.cookies?.jwt;
 
   if (!token) {
-    return res.status(401).json({ message: "Unauthorized - No Token Provided" });
+    return res.status(401).json({ message: "Unauthorized-No Token Provided" });
   }
 
   try {
@@ -19,6 +19,6 @@ export const protect = async (req, res, next) => {
     req.user = user;
     next();
   } catch (err) {
-    return res.status(401).json({ message: "Unauthorized - Invalid Token", error: err.message });
+    return res.status(401).json({ message: "Unauthorized-Invalid Token", error: err.message });
   }
 };

@@ -40,7 +40,7 @@ function Preview({ profile, setProfile }) {
     <div className="profile-wrapper">
       <div className="profile-pic-container">
         <img
-          src={profile || "https://assets.onecompiler.app/42sryw8q2/42sryuhsc/evadsc.webp"}
+          src={profile || "https://uploads.onecompiler.io/42sryw8q2/42sryuhsc/c0749b7cc401421662ae901ec8f9f660.jpg"}
           alt="Profile"
           className="profile-pic"
         />
