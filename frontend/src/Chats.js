@@ -18,7 +18,7 @@ export const Chats = create((set, get) => ({
 
   getProfile: async () => {
     try {
-      const res = await axios.get("http://localhost:6002/auth/me", {
+      const res = await axios.get(`${import.meta.env.VITE_REACT_APP_BACKEND_BASEURL}/auth/me`, {
         withCredentials: true,
       });
       set({ 
@@ -37,7 +37,7 @@ export const Chats = create((set, get) => ({
   getUsers: async () => {
     set({ isUsersLoad: true });
     try {
-      const res = await axios.get("http://localhost:6002/message/users", {
+      const res = await axios.get(`${import.meta.env.VITE_REACT_APP_BACKEND_BASEURL}/message/users`, {
         withCredentials: true,
       });
       set({ users: res.data });
@@ -52,7 +52,7 @@ export const Chats = create((set, get) => ({
     try {
       const { socket } = get();
       const res = await axios.post(
-        `http://localhost:6002/message/send/${messageData.receiver}`,
+        `${import.meta.env.VITE_REACT_APP_BACKEND_BASEURL}/message/send/${messageData.receiver}`,
         messageData,
         { withCredentials: true }
       );
@@ -91,7 +91,7 @@ export const Chats = create((set, get) => ({
 
   loadSidebarUsers: async () => {
     try {
-      const res = await axios.get("http://localhost:6002/auth/texted", {
+      const res = await axios.get(`${import.meta.env.VITE_REACT_APP_BACKEND_BASEURL}/auth/texted`, {
         withCredentials: true,
       });
       set({ sidebarUsers: res.data, texted: res.data });
@@ -103,7 +103,7 @@ export const Chats = create((set, get) => ({
   getMessages: async (userId) => {
     set({ isMsgLoad: true });
     try {
-      const res = await axios.get(`http://localhost:6002/message/${userId}`, {
+      const res = await axios.get(`${import.meta.env.VITE_REACT_APP_BACKEND_BASEURL}/message/${userId}`, {
         withCredentials: true,
       });
       set({ messages: res.data });
@@ -134,7 +134,7 @@ export const Chats = create((set, get) => ({
     }
 
     // Create new socket connection
-    const newSocket = io("http://localhost:6002", {
+    const newSocket = io(`${import.meta.env.VITE_REACT_APP_BACKEND_BASEURL}`, {
       withCredentials: true,
       autoConnect: true,
       reconnection: true,
@@ -203,7 +203,7 @@ export const Chats = create((set, get) => ({
 
   fetchAndAddUserToSidebar: async (userId) => {
     try {
-      const res = await axios.get(`http://localhost:6002/auth/user/${userId}`, {
+      const res = await axios.get(`${import.meta.env.VITE_REACT_APP_BACKEND_BASEURL}/auth/user/${userId}`, {
         withCredentials: true,
       });
       set(state => ({

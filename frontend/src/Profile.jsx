@@ -58,7 +58,7 @@ const Profile=()=>{
 
     const handleUpdate=async()=>{
         try{
-            const res=await axios.put("http://localhost:6002/auth/update-profile",{
+            const res=await axios.put(`${import.meta.env.VITE_REACT_APP_BACKEND_BASEURL}/auth/update-profile`,{
                 email,profile
             });
             if(res.data.response==="profile updated"){
