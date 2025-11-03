@@ -10,7 +10,6 @@
   100% { transform: translateY(0px); }
 }
 .logo{
-    
     text-align: center;
     animation: float 3s ease-in-out infinite;
 }

@@ -1,6 +1,6 @@
 .skeleton-side {
   padding: 20px;
-  background-color: #262626;
+  background-color: #242424;
   height: 100vh;
   overflow-y: auto;
   font-family: 'Courier New', Courier, monospace;
@@ -17,7 +17,7 @@
   width: 30px;
   height: 50px;
   background: linear-gradient(to top, #8b8b8b 60%, #ebb978 60%);
-  border: 2px solid #3a3a3a;
+  border: 2px solid #403e3e;
   border-radius: 0 0 15px 15px;
   animation: bubble 1.2s infinite ease-in-out;
 }

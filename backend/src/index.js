@@ -32,7 +32,7 @@ const connectDB = async () => {
     console.log('✅ MongoDB connected');
   } catch (err) {
     console.error('❌ MongoDB connection error:', err.message);
-    process.exit(1); // Exit if DB connection fails
+    process.exit(1); 
   }
 };
 
