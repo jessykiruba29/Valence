@@ -10,7 +10,7 @@ const Home=()=>{
     const [profile,setProfile]=useState("");
 
     useEffect(() => {
-    axios.get("http://localhost:6002/auth/me", { withCredentials: true })
+    axios.get(`${import.meta.env.VITE_REACT_APP_BACKEND_BASEURL}/auth/me`, { withCredentials: true })
     .then((res) => {
       Chats.getState().setMyId(res.data._id);
     })
